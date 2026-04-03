@@ -1,0 +1,78 @@
+/* Controls.css */
+
+.controls-container {
+    display: flex;
+    gap: 16px;
+    padding: 24px;
+    background-color: #f8faf8; /* Very faint warm white */
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 10px 25px rgba(107, 138, 114, 0.08); /* Soft sage shadow */
+    width: fit-content;
+    margin: 20px auto;
+  }
+  
+  .control-btn {
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: 500;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+  }
+  
+  /* Start Button - Warm Leaf Green */
+  .start-btn {
+    background-color: #7da67d;
+    color: white;
+  }
+  
+  .start-btn:hover:not(:disabled) {
+    background-color: #6a8f6a;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(125, 166, 125, 0.3);
+  }
+  
+  /* Stop Button - Soft Earthy Tone */
+  .stop-btn {
+    background-color: #e8ede8;
+    color: #556b55;
+  }
+  
+  .stop-btn:hover:not(:disabled) {
+    background-color: #dbe3db;
+    color: #3e4f3e;
+  }
+  
+  /* Mute Button - Neutral and Clean */
+  .mute-btn {
+    background-color: white;
+    border: 1.5px solid #e0e7e0;
+    color: #6b8a72;
+  }
+  
+  .mute-btn.muted {
+    background-color: #fff1f1; /* Hint of warmth when muted */
+    color: #a67d7d;
+    border-color: #f0e2e2;
+  }
+  
+  /* Disabled State - Faded and Peaceful */
+  .control-btn:disabled, 
+  .control-btn.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none !important;
+    box-shadow: none !important;
+    filter: grayscale(0.2);
+  }
+  
+  .control-btn:active:not(:disabled) {
+    transform: scale(0.96);
+  }

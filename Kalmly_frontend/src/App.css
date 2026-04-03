@@ -1,0 +1,87 @@
+/* App.css */
+
+:root {
+    --sage-primary: #7da67d;
+    --sage-light: #f8faf8;
+    --moss-text: #556b55;
+    --bg-gradient: linear-gradient(135deg, #fdfdfb 0%, #f4f7f4 100%);
+  }
+  
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg-gradient);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+  }
+  
+  .app-container {
+    background-color: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px); /* Modern glass effect */
+    padding: 40px;
+    border-radius: 32px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 20px 40px rgba(107, 138, 114, 0.1);
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 30px; /* Even spacing between components */
+  }
+  
+  .app-title {
+    color: var(--moss-text);
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin: 0;
+    letter-spacing: -0.02em;
+  }
+  
+  /* Subtle accent line under the title */
+  .app-title::after {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 3px;
+    background-color: var(--sage-primary);
+    margin: 12px auto 0;
+    border-radius: 10px;
+    opacity: 0.6;
+  }
+  
+  /* Ensure all sub-components sit nicely */
+  .app-container > * {
+    width: 100%;
+  }
+  /* App.css Updates */
+
+.app-container {
+    /* 1. Reset and Sizing */
+    box-sizing: border-box; /* Crucial: makes padding stay INSIDE the width */
+    width: 90%;             /* Responsive width for mobile */
+    max-width: 440px;       /* Keeps it elegant on desktop */
+    
+    /* 2. Layout Strategy */
+    display: flex;
+    flex-direction: column;
+    align-items: center;    /* Centers children horizontally */
+    justify-content: center; /* Centers children vertically */
+    gap: 32px;              /* Consistent breathing room between parts */
+    
+    /* 3. Visuals */
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 32px;
+    box-shadow: 0 20px 50px rgba(125, 166, 125, 0.1);
+  }
+  
+  /* Ensure child components don't overflow or shrink weirdly */
+  .app-container > * {
+    flex-shrink: 0; 
+    width: 100%;            /* Force children to fill the container width */
+    box-sizing: border-box;
+  }

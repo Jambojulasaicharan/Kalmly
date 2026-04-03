@@ -1,0 +1,59 @@
+/* Visualizer.css */
+
+.visualizer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+  /* The "Track" or Background of the bar */
+  .visualizer-bar-bg {
+    width: 100%;
+    height: 8px;
+    background-color: #f0f4f0; /* Soft warm white/green */
+    border-radius: 10px;
+    overflow: hidden; /* Ensures the fill doesn't bleed out */
+    position: relative;
+  }
+  
+  /* The Animated Fill */
+  .visualizer-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #a3c4a3 0%, #7da67d 100%);
+    border-radius: 10px;
+    /* Crucial for the "Peaceful" feel: smooths out the randomness */
+    transition: width 0.15s ease-out; 
+    box-shadow: 0 0 10px rgba(125, 166, 125, 0.2);
+  }
+  
+  .visualizer-label {
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #8fa38f;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin: 0;
+    transition: color 0.3s ease;
+  }
+  
+  /* Subtle glow effect when active */
+  .visualizer-label.active {
+    color: #6b8a72;
+  }
+  
+  /* Optional: Add a very faint pulse to the whole container when recording */
+  .visualizer-container:has(.visualizer-bar-fill[style*="width"]) {
+    animation: subtle-pulse 2s infinite ease-in-out;
+  }
+  
+  @keyframes subtle-pulse {
+    0% { opacity: 0.8; }
+    50% { opacity: 1; }
+    100% { opacity: 0.8; }
+  }

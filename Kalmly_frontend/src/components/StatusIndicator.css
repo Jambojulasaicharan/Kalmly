@@ -1,0 +1,64 @@
+/* StatusIndicator.css */
+
+.status-container {
+    display: flex;
+    gap: 20px;
+    padding: 10px 20px;
+    background-color: #ffffff; /* Clean white */
+    border: 1px solid #edf2ed; /* Very faint warm green border */
+    border-radius: 50px; /* Capsule shape for a friendly feel */
+    width: fit-content;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(107, 138, 114, 0.05); /* Very light shadow */
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    font-size: 0.9rem;
+  }
+  
+  .status-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #556b55; /* Muted moss green for text */
+  }
+  
+  /* The Status Dot */
+  .status-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    transition: all 0.5s ease;
+  }
+  
+  .status-dot.online {
+    background-color: #7da67d; /* Sage green */
+    box-shadow: 0 0 8px rgba(125, 166, 125, 0.4); /* Soft glow */
+  }
+  
+  .status-dot.offline {
+    background-color: #d1d9d1; /* Soft greyish green */
+  }
+  
+  .status-text {
+    font-weight: 500;
+    letter-spacing: 0.01em;
+  }
+  
+  /* Latency Section */
+  .latency-label {
+    color: #a3b0a3; /* Lighter sage for labels */
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  
+  .latency-value {
+    font-family: 'Courier New', Courier, monospace; /* Monospace for numbers looks professional */
+    font-weight: 600;
+    color: #6b8a72;
+  }
+  
+  /* Subtle separator between items */
+  .status-item:not(:last-child) {
+    border-right: 1.5px solid #f0f4f0;
+    padding-right: 16px;
+  }

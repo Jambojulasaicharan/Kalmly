@@ -1,0 +1,53 @@
+/* Subtitles.css */
+
+.subtitle-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+    margin: 10px 0;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  .subtitle {
+    padding: 14px 18px;
+    border-radius: 18px;
+    line-height: 1.5;
+    font-size: 0.95rem;
+    max-width: 90%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+    transition: all 0.3s ease;
+  }
+  
+  /* User Subtitle - Clean & Neutral */
+  .subtitle.user {
+    align-self: flex-start;
+    background-color: #ffffff;
+    color: #6b7a6b;
+    border-bottom-left-radius: 4px; /* Distinct "bubble" look */
+    border: 1px solid #f0f4f0;
+  }
+  
+  /* AI Subtitle - Warm Sage */
+  .subtitle.ai {
+    align-self: flex-end;
+    background-color: #eef3ee; /* Very light sage tint */
+    color: #4a5e4a;
+    border-bottom-right-radius: 4px;
+    text-align: right;
+  }
+  
+  .label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 4px;
+    opacity: 0.6;
+  }
+  
+  /* Empty state handling */
+  .subtitle:empty {
+    display: none;
+  }
